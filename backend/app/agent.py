@@ -1,7 +1,7 @@
 """
 agent.py — Agentic Research Assistant using LangGraph.
 
-NEW vs Lecture 18 (Document Butler):
+NEW Things (Document Butler):
   1. LangGraph StateGraph — instead of a linear RAG chain, the agent has a
      graph of nodes (steps). Each node can make decisions and route the flow.
   2. validate_topic — NEW gate node: LLM checks if the topic is worth researching
@@ -30,7 +30,7 @@ Agent flow (graph):
     └─ "both"      → [web_search] → [kb_search] → [synthesize]
                      (kb_search skips automatically if Qdrant not configured)
 
-Connection to Lecture 15 (Agentic RAG):
+Connection (Agentic RAG):
   In Lecture 15 the agent could RETRY and fall back to web search.
   Here the agent PLANS FIRST (validate → analyze → decide) and then executes.
   Planning before acting is a key mental model shift in agentic AI systems.

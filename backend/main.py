@@ -3,7 +3,7 @@ main.py — Entry point for the Agentic Research Assistant API.
 
 WHAT THIS FILE DOES:
   This is the thin "entry point" that wires everything together.
-  It follows the same pattern as Lecture 18's main.py:
+  It follows the same pattern as Like:
 
     1. Create the FastAPI app
     2. Add middleware (CORS)
@@ -14,7 +14,7 @@ WHAT THIS FILE DOES:
   All route declarations live in app/routes.py.
   All agent logic lives in app/agent.py.
 
-NEW IN LECTURE 19 (vs Lecture 18):
+NEW IN Thing over here:
   - LangGraph agent (built once at startup, reused for every request)
   - SQLite database (initialized at startup via init_db())
   - SSE streaming endpoint (POST /research)
@@ -22,11 +22,11 @@ NEW IN LECTURE 19 (vs Lecture 18):
   - History management (GET/DELETE /history)
 
 HOW TO RUN:
-    cd lecture_20_agentic_researcher/backend
+    cd Agentic_Research_Assistant/backend
     uvicorn main:app --reload --port 8002
 
   Then open the frontend:
-    cd lecture_20_agentic_researcher/frontend
+    cd Agentic_Research_Assistant/frontend
     npm install && npm run dev
     → http://localhost:5173
 
